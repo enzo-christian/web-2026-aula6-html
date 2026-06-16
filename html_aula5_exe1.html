@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML + CSS + JS</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            color: #333;
+        }
+
+        /* Exercício 6 */
+        nav {
+            position: fixed;
+            top: 0px;
+            width: 100%;
+        }
+
+        .nav-links {
+            position: absolute;
+            top: 10px;
+            left: 200px;
+            list-style: none; /* Ajuste para remover bullets da lista */
+        }
+
+        .nav-links li {
+            font-family: monospace;
+            font-size: 1.5em;
+            display: inline;
+            background: lightblue;
+            margin-right: 15px;
+        }
+
+        /* Exercício 7 */
+        .login-btn {
+            position: fixed;
+            top: 15px;
+            right: 20px;
+            background-color: #064e3b;
+            color: white;
+            border-radius: 20px;
+            padding: 10px 20px;
+            border: none;
+        }
+
+        /* Exercício 8 */
+        .header-logo {
+            position: fixed;
+            top: 15px;
+            left: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Exercício 9 */
+        .titulo {
+            position: absolute;
+            top: 150px;
+            left: 500px;
+        }
+
+        /* Exercício 10 */
+        .itens {
+            position: absolute;
+            top: 350px;
+        }
+
+        /* Exercício 11 */
+        #um {
+            position: absolute;
+            left: 50px;
+            width: 20%;
+        }
+
+        #dois {
+            position: absolute;
+            left: 350px;
+            width: 20%;
+        }
+
+        #tres {
+            position: absolute;
+            left: 650px;
+            width: 20%;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-logo">
+            <img src="html_aula5_ex1_fig1.svg" alt="ADS logo" style="width: 40px; margin-right: 10px;">
+            <strong>ADS</strong>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li>Programação</li>
+                <li>Redes</li>
+                <li>Banco de dados</li>
+                <li>Web</li>
+                <li>Mobile</li>
+            </ul>
+        </nav>
+        <button class="login-btn">Efetuar login</button>
+    </header>
+
+    <section class="titulo">
+        <h1>Front-end é tudo aquilo<br>que o usuário vê na web</h1>
+        <p>Três tecnologias permitem criar sites mais interessantes. <br>Abaixo resumimos cada uma delas.</p>
+    </section>
+
+    <section class="itens">
+        <article id="um">
+            <img src="html_aula5_ex1_fig2.svg" alt="Ícone Sync">
+            <h2>HTML</h2>
+            <p>Linguagem de marcação. Fornece a estrutura da página definindo os elementos.</p>
+        </article>
+        <article id="dois">
+            <img src="html_aula5_ex1_fig3.svg" alt="Ícone Refine">
+            <h2>CSS</h2>
+            <p>Linguagem de estilo. Define a aparência visual e o layout dos elementos definidos em HTML.</p>
+        </article>
+        <article id="tres">
+            <img src="html_aula5_ex1_fig4.svg" alt="Ícone Close the loop">
+            <h2>JavaScript</h2>
+            <p>Linguagem de programação. Adiciona interação com o usuário e atualização no conteúdo HTML e CSS.</p>
+        </article>
+    </section>
+</body>
+
+</html>
